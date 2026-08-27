@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CineWave — Stream Beyond Limits</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+  <a class="logo" href="index.html"><span>C</span>CineWave</a>
+  <button class="menu-toggle" aria-label="Open menu">☰</button>
+  <nav class="nav-links">
+    <a class="active" href="index.html">Home</a><a href="movies.html">Movies</a><a href="tv-shows.html">TV Shows</a>
+    <a href="categories.html">Categories</a><a href="my-list.html">My List</a>
+  </nav>
+  <div class="nav-actions"><a href="search.html">⌕</a><a href="login.html" class="profile">CW</a></div>
+</header>
+
+<main>
+<section class="hero" style="--hero:url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1800&q=85')">
+  <div class="hero-content">
+    <span class="eyebrow">CINEWAVE ORIGINAL</span>
+    <h1>Midnight<br>Horizons</h1>
+    <p class="hero-meta">2026 <b>•</b> 2h 18m <b>•</b> 16+ <b>•</b> Sci-Fi, Thriller</p>
+    <p>A mysterious signal from beyond the stars changes everything. One crew has twelve hours to decide whether humanity is ready to answer.</p>
+    <div class="hero-buttons"><a class="btn primary" href="watch.html">▶ Watch Now</a><button class="btn ghost add-list" data-id="midnight">＋ My List</button></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head"><h2>Trending Now</h2><a href="movies.html">See all →</a></div>
+  <div class="movie-row" data-row="trending"></div>
+</section>
+<section class="section">
+  <div class="section-head"><h2>Popular Movies</h2><a href="movies.html">See all →</a></div>
+  <div class="movie-row" data-row="popular"></div>
+</section>
+<section class="section">
+  <div class="section-head"><h2>New Releases</h2><a href="movies.html">See all →</a></div>
+  <div class="movie-row" data-row="new"></div>
+</section>
+<section class="section">
+  <div class="section-head"><h2>Because You Watched</h2><a href="movies.html">See all →</a></div>
+  <div class="movie-row" data-row="recommended"></div>
+</section>
+</main>
+
+<footer><div><a class="logo" href="index.html"><span>C</span>CineWave</a><p>Your next story starts here.</p></div>
+<div class="footer-links"><a href="#">Help Center</a><a href="#">Terms</a><a href="#">Privacy</a><a href="contact.html">Contact</a></div>
+<p class="copy">© 2026 CineWave. All rights reserved.</p></footer>
+<div id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
